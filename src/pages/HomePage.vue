@@ -20,6 +20,7 @@ return projectStore.projectTitle(task.projectId)
 <f7-nav-right><f7-link href="/about/">Про застосунок</f7-link></f7-nav-right>
 </f7-navbar>
 <div class="tf3-container">
+<f7-block><f7-link href="/server-data/">Серверні дані</f7-link></f7-block>
 <section class="tf3-hero">
 <div class="tf3-eyebrow">TASKFLOW / DASHBOARD</div>
 <h1>Панель керування</h1>
