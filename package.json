@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "test:conflicts": "node --test --test-reporter=spec tests/conflict-count.test.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
