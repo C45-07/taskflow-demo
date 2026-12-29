@@ -35,7 +35,7 @@ export default defineConfig({
       workbox: {
         navigateFallback: '/index.html',
         // Відповіді API не кешуються Service Worker.
-        navigateFallbackDenylist: [/^\/api\//],
+        navigateFallbackDenylist: [/^\/api(\/|$)/],
         globPatterns: ['**/*.{html,js,css,png,svg,ico,woff2}'],
         cleanupOutdatedCaches: true,
       },
